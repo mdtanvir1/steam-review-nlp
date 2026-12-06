@@ -1,0 +1,133 @@
+appid,which,order,source,content_gate,cards_after_each_scroll,cards_parsed
+493520,all,mostrecent,live,True,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+493520,all,toprated,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+493520,negative,mostrecent,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+493520,negative,toprated,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+1903340,all,mostrecent,live,True,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+1903340,all,toprated,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+1903340,negative,mostrecent,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+1903340,negative,toprated,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+2400430,all,mostrecent,live,False,"[10, 20, 30, 40, 50, 60, 70, 79, 89, 99, 109]",109
+2400430,all,toprated,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+2400430,negative,mostrecent,live,False,"[10, 19, 29, 39, 49, 59, 69, 79, 89, 99, 109]",109
+2400430,negative,toprated,live,False,"[10, 20, 30, 39, 49, 59, 69, 79, 89, 99, 109]",109
+3912370,all,mostrecent,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+3912370,all,toprated,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+3912370,negative,mostrecent,live,False,[0],0
+3912370,negative,toprated,live,False,[0],0
+1013320,all,mostrecent,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+1013320,all,toprated,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+1013320,negative,mostrecent,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+1013320,negative,toprated,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+2448340,all,mostrecent,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+2448340,all,toprated,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+2448340,negative,mostrecent,live,False,"[10, 20, 30, 40, 45]",45
+2448340,negative,toprated,live,False,"[10, 20, 30, 40, 45]",45
+221680,all,mostrecent,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+221680,all,toprated,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+221680,negative,mostrecent,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+221680,negative,toprated,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+3191030,all,mostrecent,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+3191030,all,toprated,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+3191030,negative,mostrecent,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+3191030,negative,toprated,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+2060480,all,mostrecent,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+2060480,all,toprated,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+2060480,negative,mostrecent,live,False,"[10, 14]",14
+2060480,negative,toprated,live,False,"[10, 14]",14
+3238580,all,mostrecent,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+3238580,all,toprated,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+3238580,negative,mostrecent,live,False,[7],7
+3238580,negative,toprated,live,False,[7],7
+2658450,all,mostrecent,live,True,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+2658450,all,toprated,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+2658450,negative,mostrecent,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+2658450,negative,toprated,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+1564090,all,mostrecent,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+1564090,all,toprated,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+1564090,negative,mostrecent,live,False,"[10, 20, 26]",26
+1564090,negative,toprated,live,False,"[10, 20, 26]",26
+3681810,all,mostrecent,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+3681810,all,toprated,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+3681810,negative,mostrecent,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+3681810,negative,toprated,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+1625450,all,mostrecent,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+1625450,all,toprated,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+1625450,negative,mostrecent,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 89, 99, 109]",109
+1625450,negative,toprated,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+1996210,all,mostrecent,live,True,"[10, 20, 30, 40, 50, 60, 70, 76]",76
+1996210,all,toprated,live,False,"[10, 20, 30, 40, 50, 60, 70, 76]",76
+1996210,negative,mostrecent,live,False,[5],5
+1996210,negative,toprated,live,False,[5],5
+1736300,all,mostrecent,live,False,"[10, 20, 30, 40, 41]",41
+1736300,all,toprated,live,False,"[10, 20, 30, 40, 41]",41
+1736300,negative,mostrecent,live,False,[4],4
+1736300,negative,toprated,live,False,[4],4
+1647550,all,mostrecent,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+1647550,all,toprated,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+1647550,negative,mostrecent,live,False,"[10, 20, 30, 40, 50, 60, 68]",68
+1647550,negative,toprated,live,False,"[10, 20, 30, 40, 50, 60, 68]",68
+1773490,all,mostrecent,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 87]",87
+1773490,all,toprated,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 87]",87
+1773490,negative,mostrecent,live,False,[5],5
+1773490,negative,toprated,live,False,[5],5
+2302080,all,mostrecent,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+2302080,all,toprated,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+2302080,negative,mostrecent,live,False,[4],4
+2302080,negative,toprated,live,False,[4],4
+1382330,all,mostrecent,live,True,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+1382330,all,toprated,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+1382330,negative,mostrecent,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+1382330,negative,toprated,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+1902690,all,mostrecent,live,True,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+1902690,all,toprated,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+1902690,negative,mostrecent,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+1902690,negative,toprated,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+997010,all,mostrecent,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+997010,all,toprated,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+997010,negative,mostrecent,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+997010,negative,toprated,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+1401590,all,mostrecent,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+1401590,all,toprated,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+1401590,negative,mostrecent,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+1401590,negative,toprated,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+3224310,all,mostrecent,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+3224310,all,toprated,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+3224310,negative,mostrecent,live,False,[9],9
+3224310,negative,toprated,live,False,[9],9
+1755100,all,mostrecent,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+1755100,all,toprated,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+1755100,negative,mostrecent,live,False,"[10, 20, 27]",27
+1755100,negative,toprated,live,False,"[10, 20, 27]",27
+770810,all,mostrecent,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+770810,all,toprated,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+770810,negative,mostrecent,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+770810,negative,toprated,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+2508780,all,mostrecent,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+2508780,all,toprated,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+2508780,negative,mostrecent,live,False,"[10, 20, 30, 40, 50, 60, 68]",68
+2508780,negative,toprated,live,False,"[10, 20, 30, 40, 50, 60, 68]",68
+1874880,all,mostrecent,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+1874880,all,toprated,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+1874880,negative,mostrecent,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+1874880,negative,toprated,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+975370,all,mostrecent,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+975370,all,toprated,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+975370,negative,mostrecent,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+975370,negative,toprated,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+1993180,all,mostrecent,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+1993180,all,toprated,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+1993180,negative,mostrecent,live,False,"[10, 20, 24]",24
+1993180,negative,toprated,live,False,"[10, 20, 24]",24
+2479770,all,mostrecent,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+2479770,all,toprated,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+2479770,negative,mostrecent,live,False,[6],6
+2479770,negative,toprated,live,False,[6],6
+1643310,all,mostrecent,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+1643310,all,toprated,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+1643310,negative,mostrecent,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+1643310,negative,toprated,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+1839810,all,mostrecent,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+1839810,all,toprated,live,False,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]",100
+1839810,negative,mostrecent,live,False,"[10, 20, 30, 36]",36
+1839810,negative,toprated,live,False,"[10, 20, 30, 36]",36

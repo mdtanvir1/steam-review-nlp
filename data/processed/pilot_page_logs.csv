@@ -1,0 +1,21 @@
+appid,which,order,source,cards_parsed,cards_after_each_scroll
+1125240,all,mostrecent,cache,100,
+1125240,all,toprated,cache,100,
+1125240,negative,mostrecent,cache,66,
+1125240,negative,toprated,cache,66,
+436780,all,mostrecent,live,100,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]"
+436780,all,toprated,live,100,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]"
+436780,negative,mostrecent,live,100,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]"
+436780,negative,toprated,live,100,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]"
+1668510,all,mostrecent,live,100,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]"
+1668510,all,toprated,live,100,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]"
+1668510,negative,mostrecent,live,29,"[10, 20, 29]"
+1668510,negative,toprated,live,29,"[10, 20, 29]"
+2625420,all,mostrecent,live,100,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]"
+2625420,all,toprated,live,100,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]"
+2625420,negative,mostrecent,live,100,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]"
+2625420,negative,toprated,live,100,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]"
+1785820,all,mostrecent,live,100,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]"
+1785820,all,toprated,live,100,"[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]"
+1785820,negative,mostrecent,live,34,"[10, 20, 30, 34]"
+1785820,negative,toprated,live,34,"[10, 20, 30, 34]"

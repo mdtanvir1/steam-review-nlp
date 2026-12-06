@@ -1,0 +1,4 @@
+check,url,status,server,via,x-cache,cf-ray,cf-cache-status,content-type,cloudflare_in_headers,challenge_page,kb
+search page,https://store.steampowered.com/search/?tags=19&category1=998&supportedlang=english,200,nginx,,,,,text/html; charset=UTF-8,False,False,699.1
+store page,https://store.steampowered.com/app/1145360/?l=english,200,nginx,,,,,text/html; charset=UTF-8,False,False,157.0
+reviews API,https://api.steampowered.com/IUserReviewsService/GetAppReviews/v1/?input_json=%7B%22appid%,200,nginx,,,,,application/json; charset=UTF-8,False,False,1.2

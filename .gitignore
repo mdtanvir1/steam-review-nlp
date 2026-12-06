@@ -1,0 +1,13 @@
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Large or regenerated files
+data/raw/
+data/models/
+data/steam_reviews.db
+data/processed/word2vec.model*
+
+# Scratch notebooks
+Untitled*.ipynb

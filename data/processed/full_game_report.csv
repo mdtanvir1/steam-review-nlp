@@ -1,0 +1,31 @@
+genre,band,rating_group,game_name,appid,cards,"usable (labelled, >= min words)",not recommended (usable),not recommended share (usable),posted from,posted to,natural negative share,sampled,sampled not recommended,content gate
+Action,high,1,GTFO,493520,372,243,151,0.62,2019-12-10,2026-12-04,0.12,34,17,True
+Action,high,2,Clair Obscur: Expedition 33,1903340,395,291,156,0.54,2025-04-24,2026-12-04,0.02,34,17,True
+Action,low,1,Capcom Fighting Collection 2,2400430,255,158,80,0.51,2025-05-16,2026-11-28,0.219,34,17,False
+Action,low,2,BEERCRUSH,3912370,130,51,0,0.0,2025-11-21,2026-11-30,0.0,34,0,False
+Action,mid,1,Firestone – Idle Clicker Online RPG,1013320,260,175,136,0.78,2019-09-26,2026-11-29,0.553,34,17,False
+Action,mid,2,TRY AGAIN,2448340,222,115,29,0.25,2023-07-15,2026-11-28,0.048,34,17,False
+Casual,high,1,Rocksmith® 2014 Edition REMASTERED LEARN & PLAY,221680,346,231,144,0.62,2013-10-26,2026-12-04,0.21,34,17,False
+Casual,high,2,Nubby's Number Factory,3191030,375,208,110,0.53,2025-03-11,2026-12-04,0.02,34,17,False
+Casual,low,1,PomoFarm,2060480,185,113,12,0.11,2022-07-06,2026-11-28,0.055,34,12,False
+Casual,low,2,A World of Keflings,3238580,189,129,5,0.04,2025-07-30,2026-12-01,0.022,34,5,False
+Casual,mid,1,LOLLIPOP CHAINSAW RePOP,2658450,333,226,132,0.58,2024-09-12,2026-12-04,0.191,34,17,True
+Casual,mid,2,Landlord of the Woods,1564090,210,126,17,0.13,2021-03-18,2026-12-03,0.032,34,17,False
+RPG,high,1,Blue Protocol: Star Resonance,3681810,235,172,143,0.83,2025-10-10,2026-12-03,0.741,34,17,False
+RPG,high,2,Muck,1625450,394,111,62,0.56,2021-06-05,2026-12-04,0.055,34,17,False
+RPG,low,1,NEO: The World Ends with You,1647550,248,160,55,0.34,2022-10-20,2026-11-29,0.058,34,17,False
+RPG,low,2,Death of a Wish,2302080,121,89,4,0.04,2024-03-11,2026-11-05,0.033,34,4,False
+RPG,mid,1,Persona® 5 Strikers,1382330,357,181,131,0.72,2021-02-22,2026-12-04,0.13,34,17,True
+RPG,mid,2,Fate/Samurai Remnant,1902690,301,177,88,0.5,2023-09-29,2026-12-01,0.077,34,17,True
+Simulation,high,1,Police Simulator: Patrol Officers,997010,307,222,158,0.71,2021-06-18,2026-12-04,0.431,34,17,False
+Simulation,high,2,Disney Dreamlight Valley,1401590,339,245,166,0.68,2022-09-07,2026-12-04,0.27,34,17,False
+Simulation,low,1,you're just imagining it,3224310,174,119,7,0.06,2024-11-06,2026-11-29,0.029,34,7,False
+Simulation,low,2,The Last Clockwinder,1755100,199,146,21,0.14,2022-06-03,2026-12-03,0.039,34,17,False
+Simulation,mid,1,"Good Pizza, Great Pizza - Cozy Cooking Simulator",770810,305,186,123,0.66,2018-06-25,2026-12-01,0.278,34,17,False
+Simulation,mid,2,STORY OF SEASONS: Grand Bazaar,2508780,249,190,54,0.28,2025-08-28,2026-12-03,0.047,34,17,False
+Strategy,high,1,Arma Reforger,1874880,375,227,139,0.61,2022-05-18,2026-12-04,0.125,34,17,False
+Strategy,high,2,Dwarf Fortress,975370,390,284,169,0.6,2022-12-07,2026-12-04,0.015,34,17,False
+Strategy,low,1,Quilts and Cats of Calico,1993180,180,117,19,0.16,2024-03-06,2026-11-18,0.088,34,17,False
+Strategy,low,2,Troublemaker 2: Beyond Dream,2479770,130,58,5,0.09,2025-09-16,2026-11-30,0.046,34,5,False
+Strategy,mid,1,Dungeons 4,1643310,292,232,137,0.59,2023-11-10,2026-11-29,0.328,34,17,False
+Strategy,mid,2,Out Of Hands,1839810,169,118,27,0.23,2025-04-22,2026-12-03,0.174,34,17,False

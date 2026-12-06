@@ -1,0 +1,15 @@
+measure,value
+Reviews in corpus,100
+Games / genres,5 / 5
+Not recommended in corpus,50%
+Natural not-recommended share (unfiltered pages),13.4%
+Words per review: mean / median,148 / 66
+Words per review: Recommended / Not (median),57 / 100
+Tokens / vocabulary (corpus),"14,839 / 2,994"
+Words used once (share of vocabulary),58%
+Reviews loaded (pools),"1,297"
+Kept by the 20-word filter,66%
+Heaps' law fit on pools: V = K * N^beta,"K = 4.3, beta = 0.66"
+"Zipf's law fit on pools (top 1,000 words)",s = 1.03
+Median hours played: Recommended / Not,29.0 / 9.6
+Under 2 hours played: Recommended / Not,7% / 21%

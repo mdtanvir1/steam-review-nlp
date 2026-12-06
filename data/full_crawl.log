@@ -1,0 +1,211 @@
+15:41:05  === full crawl started: 5 genres x 3 band(s) x 2 game(s) = 30 games; x 34 reviews = 1020 reviews ===
+15:41:05  Candidates ranked: 2328 across 30 strata
+15:42:55  Store pages done: 30 games chosen, 0 candidates skipped
+15:44:25    ERROR on GTFO (attempt 1): KeyError: 'recommended'
+15:46:15  === full crawl started: 5 genres x 3 band(s) x 2 game(s) = 30 games; x 34 reviews = 1020 reviews ===
+15:46:15  Candidates ranked: 2328 across 30 strata
+15:46:18      loaded store.steampowered.com/robots.txt | 0 min
+15:46:29  Store pages done: 30 games chosen, 0 candidates skipped
+15:46:29  Review pages to load: 120 of 120 (the rest are already saved)
+15:46:32      review page 1/120 (1%) steamcommunity.com/app/493520/reviews/ | 0 min | about 6 min left
+15:46:55      review page 2/120 (2%) steamcommunity.com/app/493520/reviews/ | 1 min | about 25 min left
+15:47:17      review page 3/120 (2%) steamcommunity.com/app/493520/negativereviews/ | 1 min | about 31 min left
+15:47:39      review page 4/120 (3%) steamcommunity.com/app/493520/negativereviews/ | 1 min | about 34 min left
+15:48:00    ERROR on GTFO (attempt 1): KeyError: 'recommended'
+15:48:07      review page 5/120 (4%) steamcommunity.com/app/493520/reviews/ | 2 min | about 37 min left
+15:48:29      review page 6/120 (5%) steamcommunity.com/app/493520/reviews/ | 2 min | about 38 min left
+15:48:51      review page 7/120 (6%) steamcommunity.com/app/493520/negativereviews/ | 3 min | about 38 min left
+15:49:14      review page 8/120 (7%) steamcommunity.com/app/493520/negativereviews/ | 3 min | about 38 min left
+15:49:34    ERROR on GTFO (attempt 2): KeyError: 'recommended'
+15:49:38  [1/30] SKIPPED GTFO after 2 attempts
+15:49:40      review page 9/120 (8%) steamcommunity.com/app/1903340/reviews/ | 3 min | about 39 min left
+15:50:03      review page 10/120 (8%) steamcommunity.com/app/1903340/reviews/ | 4 min | about 39 min left
+15:50:25      review page 11/120 (9%) steamcommunity.com/app/1903340/negativereviews/ | 4 min | about 39 min left
+15:50:48      review page 12/120 (10%) steamcommunity.com/app/1903340/negativereviews/ | 5 min | about 39 min left
+15:51:08    ERROR on Clair Obscur: Expedition 33 (attempt 1): KeyError: 'recommended'
+15:51:14      review page 13/120 (11%) steamcommunity.com/app/1903340/reviews/ | 5 min | about 39 min left
+15:51:37      review page 14/120 (12%) steamcommunity.com/app/1903340/reviews/ | 5 min | about 39 min left
+15:53:53  === full crawl started: 5 genres x 3 band(s) x 2 game(s) = 30 games; x 34 reviews = 1020 reviews ===
+15:53:53  Candidates ranked: 2328 across 30 strata
+15:53:56      loaded store.steampowered.com/robots.txt | 0 min
+15:54:04      loaded store.steampowered.com/app/2508780/ | 0 min
+15:54:07  Store pages done: 30 games chosen, 1 candidates skipped
+15:54:07  Review pages to load: 120 of 120 (the rest are already saved)
+15:54:09      review page 1/120 (1%) steamcommunity.com/app/493520/reviews/ | 0 min | about 5 min left
+15:54:32      review page 2/120 (2%) steamcommunity.com/app/493520/reviews/ | 1 min | about 25 min left
+15:54:54      review page 3/120 (2%) steamcommunity.com/app/493520/negativereviews/ | 1 min | about 31 min left
+15:55:16      review page 4/120 (3%) steamcommunity.com/app/493520/negativereviews/ | 1 min | about 33 min left
+15:55:36    ERROR on GTFO (attempt 1): KeyError: 'recommended'
+16:08:26  === full crawl started: 5 genres x 3 band(s) x 2 game(s) = 30 games; x 34 reviews = 1020 reviews ===
+16:08:26  Candidates ranked: 2328 across 30 strata
+16:08:26  Review pages to load (first choices): 120 of 120
+16:08:30      loaded store.steampowered.com/robots.txt | 0 min
+16:08:33      review page 1/120 (1%) steamcommunity.com/app/493520/reviews/ | 0 min | about 14 min left
+16:09:07      review page 2/120 (2%) steamcommunity.com/app/493520/reviews/ | 1 min | about 41 min left
+16:09:34      review page 3/120 (2%) steamcommunity.com/app/493520/negativereviews/ | 1 min | about 44 min left
+16:09:57      review page 4/120 (3%) steamcommunity.com/app/493520/negativereviews/ | 2 min | about 44 min left
+16:10:18  [1/30] Action      high GTFO                               pool  372 | sampled  34 (17 not rec.) | 2 min
+16:10:21      review page 5/120 (4%) steamcommunity.com/app/1903340/reviews/ | 2 min | about 44 min left
+16:10:57      review page 6/120 (5%) steamcommunity.com/app/1903340/reviews/ | 3 min | about 48 min left
+16:11:25      review page 7/120 (6%) steamcommunity.com/app/1903340/negativereviews/ | 3 min | about 48 min left
+16:11:49      review page 8/120 (7%) steamcommunity.com/app/1903340/negativereviews/ | 3 min | about 47 min left
+16:12:12  [2/30] Action      high Clair Obscur: Expedition 33        pool  395 | sampled  34 (17 not rec.) | 4 min
+16:12:15      review page 9/120 (8%) steamcommunity.com/app/2400430/reviews/ | 4 min | about 47 min left
+16:12:40      review page 10/120 (8%) steamcommunity.com/app/2400430/reviews/ | 4 min | about 47 min left
+16:13:03      review page 11/120 (9%) steamcommunity.com/app/2400430/negativereviews/ | 5 min | about 46 min left
+16:13:31      review page 12/120 (10%) steamcommunity.com/app/2400430/negativereviews/ | 5 min | about 46 min left
+16:13:53  [3/30] Action      low  Capcom Fighting Collection 2       pool  255 | sampled  34 (17 not rec.) | 5 min
+16:13:56      review page 13/120 (11%) steamcommunity.com/app/3912370/reviews/ | 5 min | about 45 min left
+16:14:19      review page 14/120 (12%) steamcommunity.com/app/3912370/reviews/ | 6 min | about 45 min left
+16:14:42      review page 15/120 (12%) steamcommunity.com/app/3912370/negativereviews/ | 6 min | about 44 min left
+16:15:13      review page 16/120 (13%) steamcommunity.com/app/3912370/negativereviews/ | 7 min | about 44 min left
+16:15:41  [4/30] Action      low  BEERCRUSH                          pool  130 | sampled  34 (0 not rec.) | 7 min
+16:15:44      review page 17/120 (14%) steamcommunity.com/app/1013320/reviews/ | 7 min | about 44 min left
+16:16:06      review page 18/120 (15%) steamcommunity.com/app/1013320/reviews/ | 8 min | about 43 min left
+16:16:30      review page 19/120 (16%) steamcommunity.com/app/1013320/negativereviews/ | 8 min | about 43 min left
+16:16:53      review page 20/120 (17%) steamcommunity.com/app/1013320/negativereviews/ | 8 min | about 42 min left
+16:17:14  [5/30] Action      mid  Firestone – Idle Clicker Online RP pool  260 | sampled  34 (17 not rec.) | 9 min
+16:17:17      review page 21/120 (18%) steamcommunity.com/app/2448340/reviews/ | 9 min | about 42 min left
+16:17:40      review page 22/120 (18%) steamcommunity.com/app/2448340/reviews/ | 9 min | about 41 min left
+16:18:03      review page 23/120 (19%) steamcommunity.com/app/2448340/negativereviews/ | 10 min | about 41 min left
+16:18:30      review page 24/120 (20%) steamcommunity.com/app/2448340/negativereviews/ | 10 min | about 40 min left
+16:18:54  [6/30] Action      mid  TRY AGAIN                          pool  222 | sampled  34 (17 not rec.) | 10 min
+16:18:57      review page 25/120 (21%) steamcommunity.com/app/221680/reviews/ | 11 min | about 40 min left
+16:19:20      review page 26/120 (22%) steamcommunity.com/app/221680/reviews/ | 11 min | about 39 min left
+16:19:45      review page 27/120 (22%) steamcommunity.com/app/221680/negativereviews/ | 11 min | about 39 min left
+16:20:08      review page 28/120 (23%) steamcommunity.com/app/221680/negativereviews/ | 12 min | about 38 min left
+16:20:29  [7/30] Casual      high Rocksmith® 2014 Edition REMASTERED pool  346 | sampled  34 (17 not rec.) | 12 min
+16:20:32      review page 29/120 (24%) steamcommunity.com/app/3191030/reviews/ | 12 min | about 38 min left
+16:20:54      review page 30/120 (25%) steamcommunity.com/app/3191030/reviews/ | 12 min | about 37 min left
+16:21:18      review page 31/120 (26%) steamcommunity.com/app/3191030/negativereviews/ | 13 min | about 37 min left
+16:21:42      review page 32/120 (27%) steamcommunity.com/app/3191030/negativereviews/ | 13 min | about 36 min left
+16:22:03  [8/30] Casual      high Nubby's Number Factory             pool  375 | sampled  34 (17 not rec.) | 14 min
+16:22:06      review page 33/120 (28%) steamcommunity.com/app/2060480/reviews/ | 14 min | about 36 min left
+16:22:29      review page 34/120 (28%) steamcommunity.com/app/2060480/reviews/ | 14 min | about 36 min left
+16:22:52      review page 35/120 (29%) steamcommunity.com/app/2060480/negativereviews/ | 14 min | about 35 min left
+16:23:14      review page 36/120 (30%) steamcommunity.com/app/2060480/negativereviews/ | 15 min | about 35 min left
+16:23:32  [9/30] Casual      low  PomoFarm                           pool  185 | sampled  34 (12 not rec.) | 15 min
+16:23:35      review page 37/120 (31%) steamcommunity.com/app/3238580/reviews/ | 15 min | about 34 min left
+16:24:02      review page 38/120 (32%) steamcommunity.com/app/3238580/reviews/ | 16 min | about 34 min left
+16:24:25      review page 39/120 (32%) steamcommunity.com/app/3238580/negativereviews/ | 16 min | about 33 min left
+16:24:42      review page 40/120 (33%) steamcommunity.com/app/3238580/negativereviews/ | 16 min | about 33 min left
+16:24:58  [10/30] Casual      low  A World of Keflings                pool  189 | sampled  34 (5 not rec.) | 17 min
+16:25:00      review page 41/120 (34%) steamcommunity.com/app/2658450/reviews/ | 17 min | about 32 min left
+16:25:34      review page 42/120 (35%) steamcommunity.com/app/2658450/reviews/ | 17 min | about 32 min left
+16:25:57      review page 43/120 (36%) steamcommunity.com/app/2658450/negativereviews/ | 18 min | about 31 min left
+16:26:19      review page 44/120 (37%) steamcommunity.com/app/2658450/negativereviews/ | 18 min | about 31 min left
+16:26:40  [11/30] Casual      mid  LOLLIPOP CHAINSAW RePOP            pool  333 | sampled  34 (17 not rec.) | 18 min
+16:26:43      review page 45/120 (38%) steamcommunity.com/app/1564090/reviews/ | 18 min | about 30 min left
+16:27:09      review page 46/120 (38%) steamcommunity.com/app/1564090/reviews/ | 19 min | about 30 min left
+16:27:32      review page 47/120 (39%) steamcommunity.com/app/1564090/negativereviews/ | 19 min | about 30 min left
+16:27:54      review page 48/120 (40%) steamcommunity.com/app/1564090/negativereviews/ | 19 min | about 29 min left
+16:28:14  [12/30] Casual      mid  Landlord of the Woods              pool  210 | sampled  34 (17 not rec.) | 20 min
+16:28:18      review page 49/120 (41%) steamcommunity.com/app/3681810/reviews/ | 20 min | about 29 min left
+16:28:41      review page 50/120 (42%) steamcommunity.com/app/3681810/reviews/ | 20 min | about 28 min left
+16:29:05      review page 51/120 (42%) steamcommunity.com/app/3681810/negativereviews/ | 21 min | about 28 min left
+16:29:27      review page 52/120 (43%) steamcommunity.com/app/3681810/negativereviews/ | 21 min | about 27 min left
+16:29:48  [13/30] RPG         high Blue Protocol: Star Resonance      pool  235 | sampled  34 (17 not rec.) | 21 min
+16:29:51      review page 53/120 (44%) steamcommunity.com/app/1625450/reviews/ | 21 min | about 27 min left
+16:30:13      review page 54/120 (45%) steamcommunity.com/app/1625450/reviews/ | 22 min | about 27 min left
+16:30:35      review page 55/120 (46%) steamcommunity.com/app/1625450/negativereviews/ | 22 min | about 26 min left
+16:31:01      review page 56/120 (47%) steamcommunity.com/app/1625450/negativereviews/ | 23 min | about 26 min left
+16:31:22  [14/30] RPG         high Muck                               pool  394 | sampled  34 (17 not rec.) | 23 min
+16:31:24      review page 57/120 (48%) steamcommunity.com/app/1996210/reviews/ | 23 min | about 25 min left
+16:32:08      review page 58/120 (48%) steamcommunity.com/app/1996210/reviews/ | 24 min | about 25 min left
+16:32:41      review page 59/120 (49%) steamcommunity.com/app/1996210/negativereviews/ | 24 min | about 25 min left
+16:32:59      review page 60/120 (50%) steamcommunity.com/app/1996210/negativereviews/ | 25 min | about 25 min left
+16:33:14      Sakura Hime 3: only 23 usable reviews, trying the next backup
+16:33:18      loaded store.steampowered.com/app/1736300/ | 25 min
+16:33:23      review page 61/120 (51%) steamcommunity.com/app/1736300/reviews/ | 25 min | about 24 min left
+16:33:50      review page 62/120 (52%) steamcommunity.com/app/1736300/reviews/ | 25 min | about 24 min left
+16:34:17      review page 63/120 (52%) steamcommunity.com/app/1736300/negativereviews/ | 26 min | about 23 min left
+16:34:35      review page 64/120 (53%) steamcommunity.com/app/1736300/negativereviews/ | 26 min | about 23 min left
+16:34:50      LIBLADE: only 28 usable reviews, trying the next backup
+16:34:53      loaded store.steampowered.com/app/1647550/ | 26 min
+16:34:57      review page 65/120 (54%) steamcommunity.com/app/1647550/reviews/ | 27 min | about 22 min left
+16:35:21      review page 66/120 (55%) steamcommunity.com/app/1647550/reviews/ | 27 min | about 22 min left
+16:35:44      review page 67/120 (56%) steamcommunity.com/app/1647550/negativereviews/ | 27 min | about 22 min left
+16:36:14      review page 68/120 (57%) steamcommunity.com/app/1647550/negativereviews/ | 28 min | about 21 min left
+16:36:43  [15/30] RPG         low  NEO: The World Ends with You       pool  248 | sampled  34 (17 not rec.) | 28 min
+16:36:46      review page 69/120 (57%) steamcommunity.com/app/1773490/reviews/ | 28 min | about 21 min left
+16:37:23      review page 70/120 (58%) steamcommunity.com/app/1773490/reviews/ | 29 min | about 21 min left
+16:37:57      review page 71/120 (59%) steamcommunity.com/app/1773490/negativereviews/ | 30 min | about 20 min left
+16:38:15      review page 72/120 (60%) steamcommunity.com/app/1773490/negativereviews/ | 30 min | about 20 min left
+16:38:30      Baldwin's Bear: only 30 usable reviews, trying the next backup
+16:38:33      loaded store.steampowered.com/app/2302080/ | 30 min
+16:38:37      review page 73/120 (61%) steamcommunity.com/app/2302080/reviews/ | 30 min | about 19 min left
+16:39:00      review page 74/120 (62%) steamcommunity.com/app/2302080/reviews/ | 31 min | about 19 min left
+16:39:24      review page 75/120 (62%) steamcommunity.com/app/2302080/negativereviews/ | 31 min | about 19 min left
+16:39:41      review page 76/120 (63%) steamcommunity.com/app/2302080/negativereviews/ | 31 min | about 18 min left
+16:39:57  [16/30] RPG         low  Death of a Wish                    pool  121 | sampled  34 (4 not rec.) | 32 min
+16:39:59      review page 77/120 (64%) steamcommunity.com/app/1382330/reviews/ | 32 min | about 18 min left
+16:40:35      review page 78/120 (65%) steamcommunity.com/app/1382330/reviews/ | 32 min | about 17 min left
+16:40:58      review page 79/120 (66%) steamcommunity.com/app/1382330/negativereviews/ | 33 min | about 17 min left
+16:41:22      review page 80/120 (67%) steamcommunity.com/app/1382330/negativereviews/ | 33 min | about 16 min left
+16:41:43  [17/30] RPG         mid  Persona® 5 Strikers                pool  357 | sampled  34 (17 not rec.) | 33 min
+16:41:46      review page 81/120 (68%) steamcommunity.com/app/1902690/reviews/ | 33 min | about 16 min left
+16:42:20      review page 82/120 (68%) steamcommunity.com/app/1902690/reviews/ | 34 min | about 16 min left
+16:42:44      review page 83/120 (69%) steamcommunity.com/app/1902690/negativereviews/ | 34 min | about 15 min left
+16:43:08      review page 84/120 (70%) steamcommunity.com/app/1902690/negativereviews/ | 35 min | about 15 min left
+16:43:28  [18/30] RPG         mid  Fate/Samurai Remnant               pool  301 | sampled  34 (17 not rec.) | 35 min
+16:43:31      review page 85/120 (71%) steamcommunity.com/app/997010/reviews/ | 35 min | about 14 min left
+16:43:54      review page 86/120 (72%) steamcommunity.com/app/997010/reviews/ | 35 min | about 14 min left
+16:44:21      review page 87/120 (72%) steamcommunity.com/app/997010/negativereviews/ | 36 min | about 14 min left
+16:44:44      review page 88/120 (73%) steamcommunity.com/app/997010/negativereviews/ | 36 min | about 13 min left
+16:45:04  [19/30] Simulation  high Police Simulator: Patrol Officers  pool  307 | sampled  34 (17 not rec.) | 37 min
+16:45:06      review page 89/120 (74%) steamcommunity.com/app/1401590/reviews/ | 37 min | about 13 min left
+16:45:30      review page 90/120 (75%) steamcommunity.com/app/1401590/reviews/ | 37 min | about 12 min left
+16:45:55      review page 91/120 (76%) steamcommunity.com/app/1401590/negativereviews/ | 37 min | about 12 min left
+16:46:19      review page 92/120 (77%) steamcommunity.com/app/1401590/negativereviews/ | 38 min | about 12 min left
+16:46:40  [20/30] Simulation  high Disney Dreamlight Valley           pool  339 | sampled  34 (17 not rec.) | 38 min
+16:46:45      review page 93/120 (78%) steamcommunity.com/app/3224310/reviews/ | 38 min | about 11 min left
+16:47:08      review page 94/120 (78%) steamcommunity.com/app/3224310/reviews/ | 39 min | about 11 min left
+16:47:32      review page 95/120 (79%) steamcommunity.com/app/3224310/negativereviews/ | 39 min | about 10 min left
+16:47:49      review page 96/120 (80%) steamcommunity.com/app/3224310/negativereviews/ | 39 min | about 10 min left
+16:48:05  [21/30] Simulation  low  you're just imagining it           pool  174 | sampled  34 (7 not rec.) | 40 min
+16:48:09      review page 97/120 (81%) steamcommunity.com/app/1755100/reviews/ | 40 min | about 9 min left
+16:48:32      review page 98/120 (82%) steamcommunity.com/app/1755100/reviews/ | 40 min | about 9 min left
+16:48:54      review page 99/120 (82%) steamcommunity.com/app/1755100/negativereviews/ | 40 min | about 9 min left
+16:49:16      review page 100/120 (83%) steamcommunity.com/app/1755100/negativereviews/ | 41 min | about 8 min left
+16:49:35  [22/30] Simulation  low  The Last Clockwinder               pool  199 | sampled  34 (17 not rec.) | 41 min
+16:49:39      review page 101/120 (84%) steamcommunity.com/app/770810/reviews/ | 41 min | about 8 min left
+16:50:02      review page 102/120 (85%) steamcommunity.com/app/770810/reviews/ | 42 min | about 7 min left
+16:50:24      review page 103/120 (86%) steamcommunity.com/app/770810/negativereviews/ | 42 min | about 7 min left
+16:50:47      review page 104/120 (87%) steamcommunity.com/app/770810/negativereviews/ | 42 min | about 7 min left
+16:51:07  [23/30] Simulation  mid  Good Pizza, Great Pizza - Cozy Coo pool  305 | sampled  34 (17 not rec.) | 43 min
+16:51:11      review page 105/120 (88%) steamcommunity.com/app/2508780/reviews/ | 43 min | about 6 min left
+16:51:35      review page 106/120 (88%) steamcommunity.com/app/2508780/reviews/ | 43 min | about 6 min left
+16:51:58      review page 107/120 (89%) steamcommunity.com/app/2508780/negativereviews/ | 44 min | about 5 min left
+16:52:30      review page 108/120 (90%) steamcommunity.com/app/2508780/negativereviews/ | 44 min | about 5 min left
+16:52:58  [24/30] Simulation  mid  STORY OF SEASONS: Grand Bazaar     pool  249 | sampled  34 (17 not rec.) | 45 min
+16:53:02      review page 109/120 (91%) steamcommunity.com/app/1874880/reviews/ | 45 min | about 5 min left
+16:53:25      review page 110/120 (92%) steamcommunity.com/app/1874880/reviews/ | 45 min | about 4 min left
+16:53:50      review page 111/120 (92%) steamcommunity.com/app/1874880/negativereviews/ | 45 min | about 4 min left
+16:54:13      review page 112/120 (93%) steamcommunity.com/app/1874880/negativereviews/ | 46 min | about 3 min left
+16:54:36  [25/30] Strategy    high Arma Reforger                      pool  375 | sampled  34 (17 not rec.) | 46 min
+16:54:38      review page 113/120 (94%) steamcommunity.com/app/975370/reviews/ | 46 min | about 3 min left
+16:55:01      review page 114/120 (95%) steamcommunity.com/app/975370/reviews/ | 47 min | about 2 min left
+16:55:25      review page 115/120 (96%) steamcommunity.com/app/975370/negativereviews/ | 47 min | about 2 min left
+16:55:48      review page 116/120 (97%) steamcommunity.com/app/975370/negativereviews/ | 47 min | about 2 min left
+16:56:09  [26/30] Strategy    high Dwarf Fortress                     pool  390 | sampled  34 (17 not rec.) | 48 min
+16:56:13      review page 117/120 (98%) steamcommunity.com/app/1993180/reviews/ | 48 min | about 1 min left
+16:56:36      review page 118/120 (98%) steamcommunity.com/app/1993180/reviews/ | 48 min | about 1 min left
+16:57:01      review page 119/120 (99%) steamcommunity.com/app/1993180/negativereviews/ | 49 min | about 0 min left
+16:57:23      review page 120/120 (100%) steamcommunity.com/app/1993180/negativereviews/ | 49 min | about 0 min left
+16:57:43  [27/30] Strategy    low  Quilts and Cats of Calico          pool  180 | sampled  34 (17 not rec.) | 49 min
+16:57:48      review page 121/120 (101%) steamcommunity.com/app/2479770/reviews/ | 49 min | about 0 min left
+16:58:10      review page 122/120 (102%) steamcommunity.com/app/2479770/reviews/ | 50 min | about 0 min left
+16:58:34      review page 123/120 (102%) steamcommunity.com/app/2479770/negativereviews/ | 50 min | about 0 min left
+16:58:51      review page 124/120 (103%) steamcommunity.com/app/2479770/negativereviews/ | 50 min | about 0 min left
+16:59:07  [28/30] Strategy    low  Troublemaker 2: Beyond Dream       pool  130 | sampled  34 (5 not rec.) | 51 min
+16:59:10      review page 125/120 (104%) steamcommunity.com/app/1643310/reviews/ | 51 min | about 0 min left
+16:59:37      review page 126/120 (105%) steamcommunity.com/app/1643310/reviews/ | 51 min | about 0 min left
+17:00:00      review page 127/120 (106%) steamcommunity.com/app/1643310/negativereviews/ | 52 min | about 0 min left
+17:00:24      review page 128/120 (107%) steamcommunity.com/app/1643310/negativereviews/ | 52 min | about 0 min left
+17:00:45  [29/30] Strategy    mid  Dungeons 4                         pool  292 | sampled  34 (17 not rec.) | 52 min
+17:00:49      review page 129/120 (108%) steamcommunity.com/app/1839810/reviews/ | 52 min | about 0 min left
+17:01:11      review page 130/120 (108%) steamcommunity.com/app/1839810/reviews/ | 53 min | about 0 min left
+17:01:34      review page 131/120 (109%) steamcommunity.com/app/1839810/negativereviews/ | 53 min | about 0 min left
+17:01:58      review page 132/120 (110%) steamcommunity.com/app/1839810/negativereviews/ | 54 min | about 0 min left
+17:02:20  [30/30] Strategy    mid  Out Of Hands                       pool  169 | sampled  34 (17 not rec.) | 54 min
+17:02:23  === Done in 54 min: 1020 reviews from 30 games; 441 not recommended; 4 candidates skipped ===

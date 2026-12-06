@@ -1,0 +1,4 @@
+epoch,train loss,minutes,val macro F1,val ROC-AUC,kept
+1,0.5985,5.5,0.8576,0.9342,True
+2,0.2436,5.5,0.8871,0.935,True
+3,0.1416,5.6,0.8752,0.9386,

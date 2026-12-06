@@ -1,0 +1,35 @@
+genre,band,rating_group,pick_rank,appid,title,result
+Action,high,1,1,493520,GTFO,chosen
+Action,high,2,1,1903340,Clair Obscur: Expedition 33,chosen
+Action,low,1,1,2400430,Capcom Fighting Collection 2,chosen
+Action,low,2,1,3912370,BEERCRUSH,chosen
+Action,mid,1,1,1013320,Firestone – Idle Clicker Online RPG,chosen
+Action,mid,2,1,2448340,TRY AGAIN,chosen
+Casual,high,1,1,221680,Rocksmith® 2014 Edition REMASTERED LEARN & PLAY,chosen
+Casual,high,2,1,3191030,Nubby's Number Factory,chosen
+Casual,low,1,1,2060480,PomoFarm,chosen
+Casual,low,2,1,3238580,A World of Keflings,chosen
+Casual,mid,1,1,2658450,LOLLIPOP CHAINSAW RePOP,chosen
+Casual,mid,2,1,1564090,Landlord of the Woods,chosen
+RPG,high,1,1,3681810,Blue Protocol: Star Resonance,chosen
+RPG,high,2,1,1625450,Muck,chosen
+RPG,low,1,1,1996210,Sakura Hime 3,skipped: only 23 usable reviews
+RPG,low,1,2,1736300,LIBLADE,skipped: only 28 usable reviews
+RPG,low,1,3,1647550,NEO: The World Ends with You,chosen
+RPG,low,2,1,1773490,Baldwin's Bear,skipped: only 30 usable reviews
+RPG,low,2,2,2302080,Death of a Wish,chosen
+RPG,mid,1,1,1382330,Persona® 5 Strikers,chosen
+RPG,mid,2,1,1902690,Fate/Samurai Remnant,chosen
+Simulation,high,1,1,997010,Police Simulator: Patrol Officers,chosen
+Simulation,high,2,1,1401590,Disney Dreamlight Valley,chosen
+Simulation,low,1,1,3224310,you're just imagining it,chosen
+Simulation,low,2,1,1755100,The Last Clockwinder,chosen
+Simulation,mid,1,1,770810,"Good Pizza, Great Pizza - Cozy Cooking Simulator",chosen
+Simulation,mid,2,1,2346660,DFHack - Dwarf Fortress Modding Engine,skipped: software (RPG; Simulation; Strategy)
+Simulation,mid,2,2,2508780,STORY OF SEASONS: Grand Bazaar,chosen
+Strategy,high,1,1,1874880,Arma Reforger,chosen
+Strategy,high,2,1,975370,Dwarf Fortress,chosen
+Strategy,low,1,1,1993180,Quilts and Cats of Calico,chosen
+Strategy,low,2,1,2479770,Troublemaker 2: Beyond Dream,chosen
+Strategy,mid,1,1,1643310,Dungeons 4,chosen
+Strategy,mid,2,1,1839810,Out Of Hands,chosen

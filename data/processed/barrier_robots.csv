@@ -1,0 +1,4 @@
+host,path,robots_txt_found,allowed_for_our_crawler
+https://store.steampowered.com,/search/,True,True
+https://store.steampowered.com,/app/1145360/,True,True
+https://api.steampowered.com,/IUserReviewsService/GetAppReviews/v1/,True,False

@@ -1,0 +1,75 @@
+
+--- GTFO (493520) attempt 1
+Traceback (most recent call last):
+  File "E:\Data Science\MSc In Data Science\MDSC_Masterclass 1\steam-review-nlp\steamnlp\pipeline.py", line 55, in run_full_crawl
+    sample = reviews.sample_reviews(pool, cfg)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Data Science\MSc In Data Science\MDSC_Masterclass 1\steam-review-nlp\steamnlp\reviews.py", line 65, in sample_reviews
+    neg, pos = ok[ok["recommended"] == False], ok[ok["recommended"] == True]
+                  ~~^^^^^^^^^^^^^^^
+  File "D:\Program Files\Anaconda\Lib\site-packages\pandas\core\frame.py", line 4102, in __getitem__
+    indexer = self.columns.get_loc(key)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Program Files\Anaconda\Lib\site-packages\pandas\core\indexes\range.py", line 417, in get_loc
+    raise KeyError(key)
+KeyError: 'recommended'
+
+--- GTFO (493520) attempt 1
+Traceback (most recent call last):
+  File "E:\Data Science\MSc In Data Science\MDSC_Masterclass 1\steam-review-nlp\steamnlp\pipeline.py", line 81, in run_full_crawl
+    sample = reviews.sample_reviews(pool, cfg)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Data Science\MSc In Data Science\MDSC_Masterclass 1\steam-review-nlp\steamnlp\reviews.py", line 65, in sample_reviews
+    neg, pos = ok[ok["recommended"] == False], ok[ok["recommended"] == True]
+                  ~~^^^^^^^^^^^^^^^
+  File "D:\Program Files\Anaconda\Lib\site-packages\pandas\core\frame.py", line 4102, in __getitem__
+    indexer = self.columns.get_loc(key)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Program Files\Anaconda\Lib\site-packages\pandas\core\indexes\range.py", line 417, in get_loc
+    raise KeyError(key)
+KeyError: 'recommended'
+
+--- GTFO (493520) attempt 2
+Traceback (most recent call last):
+  File "E:\Data Science\MSc In Data Science\MDSC_Masterclass 1\steam-review-nlp\steamnlp\pipeline.py", line 81, in run_full_crawl
+    sample = reviews.sample_reviews(pool, cfg)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Data Science\MSc In Data Science\MDSC_Masterclass 1\steam-review-nlp\steamnlp\reviews.py", line 65, in sample_reviews
+    neg, pos = ok[ok["recommended"] == False], ok[ok["recommended"] == True]
+                  ~~^^^^^^^^^^^^^^^
+  File "D:\Program Files\Anaconda\Lib\site-packages\pandas\core\frame.py", line 4102, in __getitem__
+    indexer = self.columns.get_loc(key)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Program Files\Anaconda\Lib\site-packages\pandas\core\indexes\range.py", line 417, in get_loc
+    raise KeyError(key)
+KeyError: 'recommended'
+
+--- Clair Obscur: Expedition 33 (1903340) attempt 1
+Traceback (most recent call last):
+  File "E:\Data Science\MSc In Data Science\MDSC_Masterclass 1\steam-review-nlp\steamnlp\pipeline.py", line 81, in run_full_crawl
+    sample = reviews.sample_reviews(pool, cfg)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Data Science\MSc In Data Science\MDSC_Masterclass 1\steam-review-nlp\steamnlp\reviews.py", line 65, in sample_reviews
+    neg, pos = ok[ok["recommended"] == False], ok[ok["recommended"] == True]
+                  ~~^^^^^^^^^^^^^^^
+  File "D:\Program Files\Anaconda\Lib\site-packages\pandas\core\frame.py", line 4102, in __getitem__
+    indexer = self.columns.get_loc(key)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Program Files\Anaconda\Lib\site-packages\pandas\core\indexes\range.py", line 417, in get_loc
+    raise KeyError(key)
+KeyError: 'recommended'
+
+--- GTFO (493520) attempt 1
+Traceback (most recent call last):
+  File "E:\Data Science\MSc In Data Science\MDSC_Masterclass 1\steam-review-nlp\steamnlp\pipeline.py", line 81, in run_full_crawl
+    sample = reviews.sample_reviews(pool, cfg)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Data Science\MSc In Data Science\MDSC_Masterclass 1\steam-review-nlp\steamnlp\reviews.py", line 65, in sample_reviews
+    neg, pos = ok[ok["recommended"] == False], ok[ok["recommended"] == True]
+                  ~~^^^^^^^^^^^^^^^
+  File "D:\Program Files\Anaconda\Lib\site-packages\pandas\core\frame.py", line 4102, in __getitem__
+    indexer = self.columns.get_loc(key)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Program Files\Anaconda\Lib\site-packages\pandas\core\indexes\range.py", line 417, in get_loc
+    raise KeyError(key)
+KeyError: 'recommended'
